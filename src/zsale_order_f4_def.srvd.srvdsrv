@@ -1,0 +1,27 @@
+@EndUserText.label: 'ZSALE_ORDER_F4_DEF'
+define service ZSALE_ORDER_F4_DEF {
+  expose ZSAL_CON_F4          as SALES_CON_F4;
+  expose ZORG_F4              as sales_organization;
+  expose ZDIST_F4_sales_order as distribution;
+  expose ZDIV_F4_sales        as division;
+  expose ZSALES_OFFICE_F4     as sales_office_group;
+  expose zsold_party_f4       as sold_to_party;
+  expose ZMARKETING_PERSON_F4 as MARKETING_PERSON_F4;
+  expose ZMARKETING_HOD_F4;
+  expose ZSUS_F4              as sustain_f4;
+  expose ZBUYER_F4            as BUYER_F4;
+  expose zship_party_f4       as SHIP_TO_PARTY_F4;
+  expose ZSAL_CONRACT_DATA    as sales_data;
+  expose ZFINISH_MAT_NEW      as Item_data;
+  expose zhead_text           as header_text;
+  expose zitem_text           as item_text;
+  expose ZCOLOR_F4            as COLOR_F4;
+  expose ZNATUREF4            as NATURE_F4;
+  expose ZSOLD_TOPARTY_F4     as Sold_Con_Party;
+  expose ZSALORDER_F4         as SALORDER_F4;
+  expose ZMATERIAL_F4         as MATERIAL_F4;
+  expose ZORDERTYPE_F4        as ORDERTYPE_F4;
+  expose ZPAYMENTTERMS_F4;
+  expose ZSALESORDE_F4;
+  expose ZSAMPLE_AUTH_DATA;
+}
